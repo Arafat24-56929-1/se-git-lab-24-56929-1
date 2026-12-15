@@ -1,0 +1,9 @@
+Card ID: T-02
+
+User Story:
+As a: Auctioneer
+I want to: Schedule auctions
+So that: Auctions start at the correct time.
+
+Acceptance Criteria:
+Auction schedule is saved successfully.
